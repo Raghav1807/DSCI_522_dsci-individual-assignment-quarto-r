@@ -11,6 +11,10 @@ The instructions are on the DSCI 522 course website.
 
 The image runs on Intel/AMD and ARM (Apple silicon) computers.
 
+### Report Link
+
+The link to the published report can be found [here](https://raghav1807.github.io/DSCI_522_dsci-individual-assignment-quarto-r/)
+
 ### Usage
 
 #### Setup
